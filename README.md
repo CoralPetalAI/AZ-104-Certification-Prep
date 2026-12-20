@@ -5,23 +5,23 @@
   </picture>
 </p>
 
-# AZ-104: Microsoft Azure Administrator Certification Prep: Nexa Air
+# AZ-104: Microsoft Azure Administrator: Nexa Air
 
-A **Petal Exam Prep** program from the Coral Petal AI Academy. You join Coral Petal AI as the Azure administrator on the Nexa Air engagement and run the airline's Azure estate, from identities and governance to storage, compute, networks, monitoring and recovery, while you prepare for Microsoft's exam AZ-104.
+A **Petal Certification Prep** program from the Coral Petal AI Academy. You join Coral Petal AI as the Azure administrator on the Nexa Air engagement and run the airline's Azure estate, from identities and governance to storage, compute, networks, monitoring and recovery, while you prepare for Microsoft's exam AZ-104.
 
 This repository becomes your lab workspace for the whole program: the setup guide, the Nexa Air lab files and the
 learner resources arrive here before the first lessons open.
 
 ## Course structure
 
-[AZ-104 - Microsoft Azure Administrator Certification Prep - Course Structure.pdf](AZ-104%20-%20Microsoft%20Azure%20Administrator%20Certification%20Prep%20-%20Course%20Structure.pdf) lists every course, module and lesson, with the quizzes,
+[AZ-104 - Microsoft Azure Administrator - Course Structure.pdf](AZ-104%20-%20Microsoft%20Azure%20Administrator%20-%20Course%20Structure.pdf) lists every course, module and lesson, with the quizzes,
 projects and final exam, in the order you take them.
 
 ## Repository layout
 
 ```
 README.md                     this file
-AZ-104 - Microsoft Azure Administrator Certification Prep - Course Structure.pdf
+AZ-104 - Microsoft Azure Administrator - Course Structure.pdf
                               every course, module and lesson, with the quizzes, projects and final exam
 .gitignore                    keeps generated data out of GitHub
 assets/                       logos for this README
